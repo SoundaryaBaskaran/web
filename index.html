@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Dharun ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+.card {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    display: none;
+    animation: fadeIn 1s ease;
+}
+.card.active {
+    display: block;
+}
+h1 {
+    color: #ff4d6d;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    background: #ff4d6d;
+    color: white;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+button:hover {
+    background: #e63950;
+}
+@keyframes fadeIn {
+    from {opacity:0; transform: scale(0.9);}
+    to {opacity:1; transform: scale(1);}
+}
+.heart {
+    font-size: 40px;
+    animation: beat 1s infinite;
+}
+@keyframes beat {
+    0%, 100% {transform: scale(1);}
+    50% {transform: scale(1.3);}
+}
+</style>
+</head>
+<body>
+
+<div class="card active">
+    <h1>Hey Dharun 👋</h1>
+    <p>Someone made something special just for you ❤️</p>
+    <button onclick="next()">Next 💌</button>
+</div>
+
+<div class="card">
+    <h1>Our Story 💫</h1>
+    <p>From a small hello to becoming my favourite person 😌</p>
+    <button onclick="next()">Next ➡️</button>
+</div>
+
+<div class="card">
+    <h1>Why You Are Special 🫶</h1>
+    <p>Your smile, your care, your silly side… everything 💖</p>
+    <button onclick="next()">Next ➡️</button>
+</div>
+
+<div class="card">
+    <h1>For You 💌</h1>
+    <p>You are my comfort, my happiness, my peace 🥹</p>
+    <button onclick="next()">Next ➡️</button>
+</div>
+
+<div class="card">
+    <h1 class="heart">💓</h1>
+    <h2>Dharun…</h2>
+    <p>Will you be mine today, tomorrow and forever? 💍</p>
+    <button onclick="showLove()">YES 😍</button>
+</div>
+
+<div class="card">
+    <h1>Yayyy! 🎉</h1>
+    <p>I knew it 😭❤️</p>
+    <p>Forever yours,<br><b>Soundarya 💖</b></p>
+</div>
+
+<script>
+let current = 0;
+const cards = document.querySelectorAll('.card');
+
+function next() {
+    cards[current].classList.remove('active');
+    current++;
+    cards[current].classList.add('active');
+}
+
+function showLove() {
+    next();
+}
+</script>
+
+</body>
+</html>
